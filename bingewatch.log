@@ -1,0 +1,7 @@
+2026-12-28 13:26:38,381 [INFO] __main__: Added show id=1 name='Breaking Bad' (https://www.imdb.com/title/tt0903747/)
+2026-12-28 13:26:53,461 [INFO] __main__: Updated show id=1 score=10.0
+2026-12-28 13:26:59,439 [INFO] __main__: Snoozed show id=1
+2026-12-28 13:27:05,198 [INFO] __main__: Unsnoozed show id=1
+2026-12-28 13:27:09,904 [WARNING] __main__: Delete failed: no show found with id=999
+2026-12-28 13:27:20,800 [ERROR] __main__: Validation error for 'update-score': Score must be a number between 0.0 and 10.0.
+2026-12-28 13:27:26,035 [INFO] __main__: Deleted show id=1
